@@ -212,10 +212,7 @@ static int resolve_model_path(wchar_t *out, size_t cap) {
     if (g_modelOverride[0]) { wcsncpy(out, g_modelOverride, cap - 1); out[cap - 1] = 0; return file_exists_w(out); }
     wchar_t base[1024] = {0}; mc_path_dir(g.exeDir, base, 1024);
     wchar_t roots[2][1100]; _snwprintf(roots[0], 1100, L"%ls\\models", base); _snwprintf(roots[1], 1100, L"%ls\\models", g.exeDir);
-    static const wchar_t *prefPack[] = { L"Columbina\\少女无眼TOON.mdcpack", L"少女无眼TOON.mdcpack", L"Columbina.mdcpack" };
-    static const wchar_t *prefPmx[] = { L"Columbina\\少女无眼TOON.pmx", L"少女无眼TOON.pmx", L"Columbina\\Columbina_TOON.pmx" };
-    for (int r = 0; r < 2; ++r) for (size_t i = 0; i < sizeof(prefPack) / sizeof(prefPack[0]); ++i) { wchar_t p[1600]; _snwprintf(p, 1600, L"%ls\\%ls", roots[r], prefPack[i]); if (file_exists_w(p)) { wcsncpy(out, p, cap - 1); out[cap - 1] = 0; return 1; } }
-    for (int r = 0; r < 2; ++r) for (size_t i = 0; i < sizeof(prefPmx) / sizeof(prefPmx[0]); ++i) { wchar_t p[1600]; _snwprintf(p, 1600, L"%ls\\%ls", roots[r], prefPmx[i]); if (file_exists_w(p)) { wcsncpy(out, p, cap - 1); out[cap - 1] = 0; return 1; } }
+    /* Generic discovery only: no model- or character-specific file names are preferred. */
     for (int pass = 0; pass < 2; ++pass) for (int r = 0; r < 2; ++r) { DWORD a = GetFileAttributesW(roots[r]); if (a != INVALID_FILE_ATTRIBUTES && (a & FILE_ATTRIBUTE_DIRECTORY)) { if (find_ext_recursive(roots[r], L"mdcpack", pass == 0 ? 1 : 0, out, cap, 5) || find_ext_recursive(roots[r], L"pmx", pass == 0 ? 1 : 0, out, cap, 5)) return 1; } }
     if (file_exists_w(kDefaultModel)) { wcsncpy(out, kDefaultModel, cap - 1); out[cap - 1] = 0; return 1; }
     if (!g_hasScreenshot && !g_tierSweep && !g_listMorphs && !g_selftest) {

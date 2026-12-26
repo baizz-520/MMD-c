@@ -64,9 +64,10 @@ Game characters, models, animations and textures
 This repository does NOT include any game character model, PMX/VMD data, textures,
 .mdcpack assets, or rendered character screenshots.
 
-Genshin Impact and its characters (including Columbina / 哥伦比娅) are intellectual
-property of COGNOSPHERE PTE. LTD. / HoYoverse / miHoYo. The third-party fan-made PMX
-model and VMD motions used for local testing belong to their respective authors and
-are subject to their own terms (including prohibitions on redistribution). This is an
-unofficial fan/learning project and is not affiliated with or endorsed by miHoYo /
-HoYoverse or by the authors of Robin in C.
+Game titles and their characters are intellectual property of their respective
+rights holders (including COGNOSPHERE PTE. LTD. / HoYoverse / miHoYo for their
+respective titles). Model and motion data that users prepare locally belong to their
+respective authors and are subject to their own terms (including prohibitions on
+redistribution). This is an independent, unofficial learning project and is not
+affiliated with or endorsed by any game company, character rights holder, or the
+authors of Robin in C.
