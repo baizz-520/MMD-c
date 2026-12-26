@@ -1,0 +1,36 @@
+# Build outputs (reproducible with build.bat + Zig 0.13+)
+/bin/
+*.exe
+*.pdb
+*.o
+*.obj
+*.dll
+*.lib
+
+# Local models / motions / textures — never commit copyrighted assets
+/models/*
+!/models/放模型到这里.txt
+*.pmx
+*.pmd
+*.vmd
+*.mdcpack
+*.vac
+*.vta
+*.bmp
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.dds
+*.tga
+
+# Runtime output screenshots may contain copyrighted character renders
+/screenshots/
+*.log
+
+# Editor / OS junk
+.vs/
+.vscode/
+*.user
+Thumbs.db
+desktop.ini

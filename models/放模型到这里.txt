@@ -1,0 +1,16 @@
+请把你从原作者/合法来源获得的 PMX 模型文件夹放在这里，例如：
+
+  models\Columbina\少女无眼TOON.pmx
+              \tex\...
+              \spa\...
+              \skin.bmp  hair.bmp  toon_defo.bmp
+
+程序启动时会自动在 models 文件夹里寻找 *.pmx（优先文件名带 TOON 的）；
+找不到时会弹出“选择 PMX 模型”对话框，也可以用：
+  bin\mmdc-c.exe --model "完整路径\模型.pmx"
+
+本分享包不包含哥伦比娅模型（PMX、贴图、bmp）或 Otonoke 动作 VMD。
+《原神》角色与美术版权归米哈游官方所有；这里的 PMX 为第三方同人 MMD 模型，
+并非米哈游官方发布的模型（模型改造者：观海，Bilibili：观海子）。
+模型作者说明要求“请勿二次配布”，动作作者说明禁止二次分发；
+请遵守原作者条款，从原始合法来源自行获取；详细见仓库根目录 README.md 与 NOTICE。

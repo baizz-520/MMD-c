@@ -1,0 +1,29 @@
+[physics] seam pairs joining garment pieces: 422
+[physics] seam pairs joining garment pieces: 422
+[physics] seam pairs joining garment pieces: 422
+[physics] seam pairs joining garment pieces: 422
+[physics] seam pairs joining garment pieces: 422
+[physics] seam pairs joining garment pieces: 422
+[physics] seam pairs joining garment pieces: 422
+[physics] seam pairs joining garment pieces: 422
+=== mmdc-c self-test (pure C11) ===
+model: Columbina | vertices=55653 triangles=80276 materials=25 bones=742 morphs=61 rigid=607 joints=956
+info: settle worst joint: 左ts_0_1 [A=頭, B=左ts_0_1] err=1.5771
+[DIAG] static drift from rest after 3s: ribbon(F_)=1.796 (右F_19_1) hair=0.495 skirt(Q)=0.878
+[PASS] settle under gravity (g=-98): finite=yes, speed=0.00, jointErr=1.5771, angleViol=0.7243 rad
+[PASS] lateral impulse stress: peak displacement=16.554 units, final speed=0.00, final joint error=1.5771, angle violation=1.0947 rad
+[DIAG] hair rot jitter: max=337.33 mean=6.94 mrad/frame (n=6552, >150mrad:25 >400mrad:0) | hair target jitter: max=3.47 mean=0.79 mrad (n=6552)
+[DIAG] cloth lin jitter: max=2.0741 mean=0.0242 units/frame (n=208936) | cloth reversals 7052 (5.0%) flutter 4846
+[DIAG] hair reversals (twitch): 4/57 moving = 7.0% | rapid re-reversals (flutter) = 2 amp=3.5 deg
+[DIAG] BACK hair (Hair11/12/13): jitter mean=7.4 mrad, >150mrad=25 | reversals 10/207 | flutter8=4
+[DIAG] hair vs cloth: worst actual penetration=0.520, worst pad clearance violation=0.520 (pad=1.00) mean=0.145 badFrames=1047/7950 | hair vs body pen=0.759 | cloth vs body pen=0.968
+[DIAG] worst penetrations: hair-cloth Bone_Hair12_R vs 右x_0_5 @9.53s | hair-body Bone_Hair13_L vs 上半身2 @2.85s | cloth-body 右x_7_6 vs 右足 @5.85s
+[DIAG] ribbon (F_) placement: samples=29200 between=0 insideHair=0 insideCloth=29200 | mean gap hair=5.699 cloth=-0.107
+[DIAG] bodies: hair=9 cloth=528
+summary: vertex finite=yes, physics finite=yes, recoveries=0, max|vertex|=29.43
+summary: max vertex travel=4.72 units, max IK residual=0.2830, max physics speed=30.00
+summary: physics jointErr<=3.6358, angleViol<=1.8662 rad, displacement<=8.790 units, speed<=30.00
+peak joint position error 3.6358: 右x横_11_0 [A=右x_11_0, B=右x_11_1]
+peak joint angle violation 1.8662 rad: 右x横_11_0
+[PASS] VMD playthrough + skinning + IK + physics over one loop (12.2s, 730 steps, 52.08s)
+MMDC-c self-test: ALL PASS (0 failed checks)

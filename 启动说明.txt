@@ -1,0 +1,41 @@
+MMD-c 纯 C11 模型查看器
+========================
+
+启动方式
+  双击本文件夹的 run.bat：按显示器方向自动选择竖屏或横屏。
+  也可以双击 run-portrait.bat（9:16 竖屏）或 run-landscape.bat（16:9 横屏）。
+  程序位于 bin\mmdc-c.exe。
+
+主要功能
+  - 支持 PMX 2.0/2.1 模型、VMD 动作与表情、IK、CPU 蒙皮、MMD 二次物理。
+  - 头发、披肩、长袖、裙摆对身体有碰撞避让。
+  - 原神风 NPR 渲染：白底、柔和冷暖阴影、发丝光带、金属与皮肤柔光、墨线描边、Bloom 与抗锯齿。
+  - 竖屏 9:16 与横屏 16:9 双模式，按 P 键即时切换并按屏幕方向重新构图，按 R 键复位视角。
+  - 四档画质：F5 Ultra、F6 High、F7 Medium、F8 Low；Auto 默认按显卡自动选择。
+  - 截图：按 S 或 F12 保存到 screenshots\ 文件夹。
+  - 单文件模型包：bin\mmdc-pack.exe 可将模型与其引用贴图封装为 .mdcpack，并做 SHA-256 完整性校验。
+
+默认界面
+  纯白背景静态模型预览，不自动加载动作。
+
+放置模型
+  将合法获取的模型文件夹放到 models\ 下，例如 models\Columbina\少女无眼TOON.pmx，
+  保留原有的 tex\、spa\、skin.bmp、hair.bmp、toon_defo.bmp 等相对路径文件。
+  程序会自动查找 models\ 下的 .mdcpack 或 .pmx；找不到时会弹出模型选择对话框。
+  也可以用命令行：run.bat --model "路径\模型.pmx" 或 run.bat --model "路径\模型.mdcpack"。
+
+播放动作
+  方式 A：命令行：
+    run.bat --vmd "路径\dance.vmd" --vmd "路径\face.vmd"
+  方式 B：启动后按 V 选择 .vmd 文件，或把 .vmd 拖进窗口（可叠加多个）。
+
+素材授权
+  《原神》及其角色、名称与美术素材的版权归米哈游（miHoYo / HoYoverse）官方所有。
+  本工具使用的 PMX 模型是《原神》角色的第三方同人 MMD 模型，并非米哈游官方发布的
+  MMD 模型；原型素材来自官方游戏美术，模型改造者为观海（Bilibili：观海子）。
+  Otonoke 动作由 tencha 等原作者制作。模型与动作均受原作者条款约束，尤其禁止
+  二次配布模型/动作数据。本工具不附带模型与动作文件；请通过原作者或合法渠道获取，
+  如需使用官方素材，请通过《原神》官方渠道获取并遵守米哈游的素材使用规则。
+
+更多说明
+  使用手册：README.md
